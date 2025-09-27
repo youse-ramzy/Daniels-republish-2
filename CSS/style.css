@@ -1,0 +1,102 @@
+
+:root{
+    --text-color: #343434;
+    --second-text-color: #738182;
+    --section-padding: 100px;
+    --section-background: #F7F7F7;
+}
+
+body{
+    font-family: "Nunito", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span{
+    font-family: "Montserrat", sans-serif;
+}
+
+/* start daniels section */
+.daniel-section{
+    width: 100%;
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.7), rgb(0,0,0,0.7)), url(../Images/imgs/bg.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.daniel-section .container .caption .hello{
+    font-size: 55px;
+}
+
+.daniel-section .container .caption .h1{
+    font-size: 70px;
+}
+/* end daniels section? */
+
+/* start nav-bar */
+.navbar .container .navbar-brand{
+    font-size: 40px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+/* end nav-bar */
+
+/* start about */
+.about{
+    padding-block: var(--section-padding);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about .container .content .h2{
+    font-family: "Montserrat", sans-serif;
+}
+/* end about  */
+
+/* start services */
+.section-head{
+    text-align: center;
+    font-size: 40;
+    font-weight: 900;
+}
+
+.services{
+    padding-block: var(--section-padding);
+}
+/* end services */
+
+/* start portfolio */
+.works{
+    padding-block: var(--section-padding);
+}
+
+.works .nav-link{
+    color: var(--text-color);
+    text-transform: uppercase;
+    border-radius: 99999px;
+}
+
+.works .nav-link.active{
+    background-color: var(--text-color);
+}
+/* end portfolio */
+
+/* start contact */
+.contact{
+    padding-block: var(--section-padding);
+}
+
+.contact .row .content a{
+    color: var(--second-text-color);
+    text-decoration: none;
+}
+/* end contact */
